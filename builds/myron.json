@@ -1,0 +1,24 @@
+{
+  "response": [
+    {
+      "maintainer": "NullCode1337",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "POCO F8 Ultra / REDMI K90 Pro Max",
+      "filename": "Synkaeon-17.0-20261228-myron-1.0-Official.zip",
+      "download": "https://pixeldrain.com/api/file/bXibaMc8?download",
+      "timestamp": 1798478031,
+      "md5": "3b20f52f983554498e45fb804bb7e9a3",
+      "sha256": "4917be8ae686fd9434eb41ebf8dcf6d601eb0a101f5678105dfc64b290aeeeca",
+      "size": 5849096203,
+      "version": "1.0",
+      "buildtype": "user",
+      "forum": "",
+      "firmware": "https://xmfirmwareupdater.com/firmware/myron",
+      "paypal": "https://donate.null.sarl",
+      "github": "NullCode1337",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}
