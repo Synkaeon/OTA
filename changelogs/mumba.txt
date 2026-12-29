@@ -1,0 +1,18 @@
+Synkaeon 1.0, first official release
+
+Highlights:
+==============================
+- Android 17 QPR2, based on LineageOS
+- Synk Lab in Settings for all customization
+- New Synkaeon look, logo and boot animation
+- Update notifications show the changelog
+- See what's new in your build from the Updater
+- Bubble notifications: open apps in a bubble from their notification
+- Linux 6.6.144 kernel
+
+Notes:
+==============================
+- Coming from another ROM: back up your files, then format data.
+- Includes Motorola firmware (A171WAAH.31-9-17).
+- Google Apps are included, do not flash GApps.
+- Report bugs with a log in https://t.me/SynkaeonChat
