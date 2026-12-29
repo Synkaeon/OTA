@@ -1,7 +1,7 @@
 {
   "response": [
     {
-      "maintainer": "Joey",
+      "maintainer": "Xray_Uncle",
       "currently_maintained": true,
       "oem": "Motorola",
       "device": "moto g57 power",
@@ -15,8 +15,8 @@
       "buildtype": "user",
       "forum": "",
       "firmware": "",
-      "paypal": "https://linktr.ee/joeyhuab",
-      "github": "joeyhuab",
+      "paypal": "",
+      "github": "parmodjiris",
       "initial_installation_images": [],
       "extra_images": []
     }
