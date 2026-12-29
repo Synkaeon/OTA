@@ -16,3 +16,6 @@ Notes:
 - Includes Motorola firmware (A171WAAH.31-9-17).
 - Google Apps are included, do not flash GApps.
 - Report bugs with a log in https://t.me/SynkaeonChat
+Notes:
+==============================
+- Mirror (Google Drive): https://drive.google.com/file/d/1Gf2g1AkVYcZAiC5M7H5eTpd4agCBH1iY/view?usp=drive_link
