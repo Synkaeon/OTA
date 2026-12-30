@@ -1,0 +1,24 @@
+{
+  "response": [
+    {
+      "maintainer": "Arsyz",
+      "currently_maintained": true,
+      "oem": "itel",
+      "device": "RS4",
+      "filename": "Synkaeon-17.0-20261229-S666LN-1.0-Official.zip",
+      "download": "https://pixeldrain.com/api/file/Zmq3kumc?download",
+      "timestamp": 1798528003,
+      "md5": "0904a9a466fc1126509b3a2318ebed37",
+      "sha256": "1de9acfc1338eed864102a12bb9f4b3315cf2f3ed6f235259a0d8eb8b5a76c74",
+      "size": 3325647136,
+      "version": "1.0",
+      "buildtype": "user",
+      "forum": "",
+      "firmware": "",
+      "paypal": "https://t.me/Arsyzprjktt/17",
+      "github": "Arsyz",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}

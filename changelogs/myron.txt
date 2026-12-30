@@ -3,7 +3,7 @@ Synkaeon 1.0, First official release
 Highlights:
 ==============================
 - Android 17 QPR2, based on LineageOS
-- Synk Lab in Settings for all customization
+- Aeon Lab in Settings for all customization
 - New Synkaeon look, logo and boot animation
 - Update notifications show the changelog
 - See what's new in your build from the Updater

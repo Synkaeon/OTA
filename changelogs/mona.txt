@@ -1,0 +1,33 @@
+Synkaeon 1.0, December 29 update
+
+Highlights:
+==============================
+- Synk Lab is now called Aeon Lab
+- New Android version page, turn it on in Aeon Lab > About
+- Network traffic monitor: new styles with a preview
+- Now Playing can show synced lyrics on the lock screen
+- New back gesture arrow style shortcut and island progress ring
+- Status bar: the HD calling icon is back
+- Trace is the new default boot animation
+- Linux 6.6.118 kernel
+
+Fixes:
+==============================
+- Two SystemUI crashes on the lock screen
+- Quick Settings: landscape layout, dark mode colors and leftover blur
+- Lock and unlock sounds with the swipe lock screen
+- Clock and icons readable right after unlocking to a light home screen
+- Volume panel: tap to set the level in the Plasma style
+
+Notes:
+==============================
+- Update from 1.0 with the Updater, your data is kept.
+- Coming from another ROM: back up your files, then format data.
+- Includes Motorola firmware (W1VAS36.62-22-26-7-2-5).
+- Do not install over Motorola firmware newer than that.
+- Google Apps are included, do not flash GApps.
+- Report bugs with a log in https://t.me/SynkaeonChat
+
+Mirrors:
+==============================
+- PixelDrain: https://pixeldrain.com/u/aNVNKgiZ

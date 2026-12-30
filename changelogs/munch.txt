@@ -1,0 +1,52 @@
+Synkaeon 1.0, first official release
+
+Highlights:
+==============================
+- Android 17 QPR2, based on LineageOS
+- Aeon Lab in Settings for all customization
+- New Synkaeon look, logo and boot animation
+- Update notifications show the changelog
+- See what's new in your build from the Updater
+- Bubble notifications: open apps in a bubble from their notification
+- RE404-based kernel, built with Clang r596125
+
+XiaomiParts:
+==============================
+- Kernel Manager to monitor and tune CPU, GPU and memory
+- Charging limit, bypass charging and charging speed
+- FPS overlay, per-app resolution and per-app touch settings
+- Double tap to wake, power-off alarm and AI Master Picture Engine
+- Display saturation, color calibration, touch polling and thermal settings
+- Some options only appear if the kernel supports them
+
+Audio and media:
+==============================
+- 64-bit audio HAL, including Bluetooth audio and SoundTrigger
+- Equalizer and visualizer work with offloaded audio
+- Fixed Dolby volume leveling, which kept changing the gain at lower volumes
+- Codec2 instead of the old OMX codecs
+- Wireless casting with the AOSP implementation
+- Screen recording uses the AIDL input surface
+- Fixed Secure NFC
+
+System:
+==============================
+- EROFS for system, system_ext and product
+- Standalone munch device tree, with the shared sm8250 code merged in and leftovers for other devices removed
+
+Notes:
+==============================
+- Coming from another ROM: back up your files, then format data.
+- 64-bit only: apps that only ship 32-bit code don't work.
+- Google Apps are included, do not flash GApps.
+- Report bugs with a log in https://t.me/SynkaeonChat
+
+Credits:
+==============================
+- Rimaki for the original XiaomiParts app and the 64-bit work
+- Everyone whose commits are in this release
+
+Mirrors:
+==============================
+- Google Drive: https://drive.google.com/uc?id=19alJZIJwfea7i-ZK6cBqBcIQutE5dho4&export=download
+- PixelDrain: https://pixeldrain.com/api/file/SyEAvGTg?download
