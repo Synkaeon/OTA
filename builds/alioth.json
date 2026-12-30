@@ -1,0 +1,14 @@
+{
+  "response": [
+    {
+      "filename": "Synkaeon-17.0-20261230-alioth-1.0-Official.zip",
+      "download": "https://downloads.sourceforge.net/project/synkaeon-alioth/1.0/Synkaeon-17.0-20261230-alioth-1.0-Official.zip",
+      "timestamp": 1798635365,
+      "md5": "86f83902c5378fa80e19286451012c59",
+      "sha256": "0d0358d84a1e3ba59691be7e77ed65ba4f9c20aa11df08c0da68696d15629d93",
+      "size": 3396762776,
+      "version": "1.0",
+      "buildtype": "user"
+    }
+  ]
+}

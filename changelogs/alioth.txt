@@ -1,0 +1,34 @@
+Synkaeon 1.0, first official release
+
+Highlights:
+==============================
+- Android 17 QPR2, based on LineageOS
+- Aeon Lab in Settings for all customization
+- New Synkaeon look and logo, with many boot animations to choose from
+- Update notifications show the changelog
+- See what's new in your build from the Updater
+- Bubble notifications: open apps in a bubble from their notification
+- Linux 4.19.325 Redline kernel, built with Clang r596125
+
+POCO F3, Redmi K40 and Mi 11X:
+==============================
+- Xiaomi Camera, with the macro lens in Professional mode and 960 fps slow motion
+- Xiaomi Parts: thermal profiles, game touch controls and refresh rate per app, MiSound, anti-flicker and high brightness
+- Dolby Atmos and Xiaomi's own vibration effects
+- Screen recording at up to 120 fps, with blur off while recording
+- Double-tap to wake works with a cable connected again
+- The phone can turn itself on for alarms
+
+Notes:
+==============================
+- Coming from another ROM or from Evolution X: back up your files, then format data.
+- Firmware is not included: https://xmfirmwareupdater.com/firmware/alioth/
+- Google Apps are included, do not flash GApps.
+- Custom kernels need the BPF changes of QPR2. Older ones do not start this ROM.
+- Report bugs with a log in https://t.me/SynkaeonChat
+
+Recovery images, flash them with fastboot before the first sideload:
+==============================
+- boot: https://downloads.sourceforge.net/project/synkaeon-alioth/1.0/boot.img
+- dtbo: https://downloads.sourceforge.net/project/synkaeon-alioth/1.0/dtbo.img
+- vendor_boot: https://downloads.sourceforge.net/project/synkaeon-alioth/1.0/vendor_boot.img

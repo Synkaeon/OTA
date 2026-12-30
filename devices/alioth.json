@@ -1,0 +1,20 @@
+{
+  "response": [
+    {
+      "maintainer": "johnmart19",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "POCO F3 / REDMI K40 / Mi 11X",
+      "forum": "",
+      "firmware": "https://xmfirmwareupdater.com/firmware/alioth/",
+      "paypal": "https://www.paypal.com/donate/?hosted_button_id=Z9M7JRG2G83R8",
+      "github": "johnmart19",
+      "initial_installation_images": [
+        "boot.img",
+        "dtbo.img",
+        "vendor_boot.img"
+      ],
+      "extra_images": []
+    }
+  ]
+}
