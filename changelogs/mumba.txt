@@ -1,21 +1,45 @@
-Synkaeon 1.0, first official release
+Synkaeon 1.0, December 30 update
 
 Highlights:
 ==============================
-- Android 17 QPR2, based on LineageOS
-- Synk Lab in Settings for all customization
-- New Synkaeon look, logo and boot animation
-- Update notifications show the changelog
-- See what's new in your build from the Updater
-- Bubble notifications: open apps in a bubble from their notification
+- Synk Lab is now called Aeon Lab, with refreshed card/tile UI, headers, live values, sliders, and pickers
+- New Android version page in Settings (toggle in Aeon Lab > About)
+- Network traffic monitor: new styles with a preview
+- Island progress ring option and audio-driven equalizer bars
+- Back gesture arrow style shortcut
+- Status bar: HD calling icon restored and bolder percentage text on cut-out battery themes
+- Trace is the new default boot animation
+- Screen recording: records at the display refresh rate, disables blur during recording, fades dim with the toolbar, and refreshes stale touch regions
+- Updater: reads maintainer/device info from devices/<codename>.json and brings back the show logo toggle
 - Linux 6.6.144 kernel
+
+Fixes:
+==============================
+- Two SystemUI crashes (NaN alpha in lockscreen blur and divide-by-zero in QS expansion fraction)
+- Quick Settings: modular QS landscape layout, Dual Shade dark mode and non-blur shade panel, compact QS gap, and Dual Shade landscape side swap
+- Lock and unlock sounds with the swipe lock screen
+- Status bar clock and icon colors readable right after unlocking to a light home screen
+- Volume panel: tap-to-seek and stretched call icon in Plasma style
+- Biometrics & Settings: hidden UDFPS icon blur behind shade, legacy UDFPS enroll button overlap, biometric enrollment text readability, and low fingerprint footer spacing
+- Keyguard fade-away and triple-tap-to-freeform fixes with the scene container
+- SettingsGoogle: dual SIM ringtone labels, device name, Quick Tap hiding with ColumbusService, battery/device manufacture date handling, and face enrollment priority
+
+Device changes (mumba):
+==============================
+- Fixed Secure Element (Thales eSE) init rc rename and blob fixup to register the ISecureElement/eSE1 AIDL interface
+- Set SYNK_BUILD_TYPE to Official
+- SELinux: allowed platform_app_36 access to Dolby DMS and vendor_audio_prop
+- SELinux: allowed hal_health_default to read vendor_soc_name_prop
+- SELinux: fixed denials for Parts app, touch, vibrator, boot (vendor_mmi_boot), GNSS, XTRA daemon, Bluetooth, update_engine, cgroup, and kernel
 
 Notes:
 ==============================
+- Update from 1.0 with the Updater, your data is kept.
 - Coming from another ROM: back up your files, then format data.
 - Includes Motorola firmware (A171WAAH.31-9-17).
 - Google Apps are included, do not flash GApps.
 - Report bugs with a log in https://t.me/SynkaeonChat
-Notes:
+
+Mirrors:
 ==============================
-- Mirror (Google Drive): https://drive.google.com/file/d/1Gf2g1AkVYcZAiC5M7H5eTpd4agCBH1iY/view?usp=drive_link
+- PixelDrain: https://pixeldrain.com/u/XZdGbwDd
