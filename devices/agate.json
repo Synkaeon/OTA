@@ -1,0 +1,16 @@
+{
+  "response": [
+    {
+      "maintainer": "exerczz1",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "Xiaomi 11T",
+      "forum": "",
+      "firmware": "https://xmfirmwareupdater.com/firmware/agate/",
+      "paypal": "https://dalink.to/exerczz1",
+      "github": "exrcz1337",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}
