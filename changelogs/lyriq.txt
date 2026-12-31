@@ -1,16 +1,23 @@
-Synkaeon 17.0 - Initial Official Release
-
-Device: Motorola Edge 40 (lyriq)
-Build version: 1.0
-Build date: December 30, 2026
-Build type: Official GApps
+Synkaeon 1.0, December 31 update
 
 Highlights:
-- Initial official Synkaeon release for Motorola Edge 40.
-- Android 17.
-- GApps included.
+==============================
+- Improved SystemUI notification-dot coloring and status-bar tint handling.
+- Refined Quick Settings slider icon coloring.
+- Improved Liquid Glass shade rendering to preserve background colors while opening.
+- Aeon Lab: moved the ColorOS Shade switch into the QS Panel Style page and removed obsolete shade-dialog strings.
+- Aeon Lab: centered the logo on the About page.
+- Included the latest QPR2 st-hal build fix tracked by the Synkaeon source manifest.
+
+Recovery images:
+==============================
+- boot.img: https://downloads.sourceforge.net/project/synkaeon-lyriq/boot.img
+- vendor_boot.img: https://downloads.sourceforge.net/project/synkaeon-lyriq/vendor_boot.img
+- dtbo.img: https://downloads.sourceforge.net/project/synkaeon-lyriq/dtbo.img
 
 Notes:
-- Follow the device-specific installation instructions.
-- Make a backup before installation.
-- Clean flash required if coming from any other rom
+==============================
+- Update from an existing Synkaeon 1.0 build using the built-in Updater. Back up important data before updating.
+- Coming from another ROM: clean flash required; back up your data before formatting.
+- Google Apps are included. Do not flash a separate GApps package.
+- Report bugs with a log in https://t.me/SynkaeonChat
