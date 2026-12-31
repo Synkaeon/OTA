@@ -1,0 +1,12 @@
+Synkaeon 1.0, first official release
+
+Highlights:
+==============================
+- Initial official release for POCO F7 (onyx).
+- Based on Android 17 QPR2.
+- Initial installation and boot tested.
+
+Notes:
+==============================
+- Coming from another ROM: back up your files, then format data.
+- Report bugs with a log in https://t.me/SynkaeonChat

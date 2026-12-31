@@ -1,0 +1,31 @@
+{
+  "response": [
+    {
+      "maintainer": "Xing-Ling_Br",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "POCO F7",
+      "forum": "",
+      "firmware": "https://github.com/Kaveer2009/fw-onyx/releases/download/Update-firmware-2/FW_ONYX_INDIA_OS3.0.3.VOLINXM.zip",
+      "paypal": "https://www.paypal.com/donate/?hosted_button_id=4265729CR7TCA",
+      "github": "JoelLucas",
+      "initial_installation_images": [
+        "boot.img",
+        "dtbo.img",
+        "vbmeta.img",
+        "init_boot.img",
+        "recovery.img",
+        "vendor_boot.img"
+      ],
+      "extra_images": [],
+      "image_links": {
+        "boot.img": "https://pixeldrain.com/api/file/TdabSaBN?download",
+        "dtbo.img": "https://pixeldrain.com/api/file/h2foTgKf?download",
+        "vbmeta.img": "https://pixeldrain.com/api/file/jwy6dw98?download",
+        "init_boot.img": "https://pixeldrain.com/api/file/ogguU3Sm?download",
+        "recovery.img": "https://pixeldrain.com/api/file/wfEfijir?download",
+        "vendor_boot.img": "https://pixeldrain.com/api/file/43G9npCr?download"
+      }
+    }
+  ]
+}
