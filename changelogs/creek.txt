@@ -1,0 +1,15 @@
+Synkaeon 1.0, first official release
+
+Highlights:
+==============================
+- Initial official release for Redmi 15
+- Android 17
+- Google Apps included
+- Linux 5.15 kernel
+
+Notes:
+==============================
+- Coming from another ROM: back up your files, then format data.
+- Recovery image must be flashed before sideloading the ROM.
+- Google Apps are included, do not flash GApps.
+- Report bugs with logs in https://t.me/SynkaeonChat
