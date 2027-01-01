@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "filename": "Synkaeon-17.0-20261231-lyriq-1.0-Official.zip",
-      "download": "https://downloads.sourceforge.net/project/synkaeon-lyriq/Synkaeon-17.0-20261231-lyriq-1.0-Official.zip",
-      "timestamp": 1798732081,
-      "md5": "39d95bda5dba82847aae732eb96fe766",
-      "sha256": "ea6fa7a9049f7de77eaafc3afe766e658493c3af14955e00be171ff5dfcc96b9",
-      "size": 3124896082,
+      "filename": "Synkaeon-17.0-20270101-lyriq-1.0-Official.zip",
+      "download": "https://downloads.sourceforge.net/project/synkaeon-lyriq/Update/Synkaeon-17.0-20270101-lyriq-1.0-Official.zip",
+      "timestamp": 1798791581,
+      "md5": "4b41adf7f4eb979dc6bbf69f8ddca5ab",
+      "sha256": "7347bf13699508f8ef8a760cacb305c6f8168be119efede63fea8ad8d076e2f7",
+      "size": 3125826705,
       "version": "1.0",
       "buildtype": "user"
     }

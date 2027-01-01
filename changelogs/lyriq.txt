@@ -1,4 +1,4 @@
-Synkaeon 1.0, December 31 update
+Synkaeon 1.0, January 1 update
 
 Highlights:
 ==============================
@@ -7,17 +7,24 @@ Highlights:
 - Improved Liquid Glass shade rendering to preserve background colors while opening.
 - Aeon Lab: moved the ColorOS Shade switch into the QS Panel Style page and removed obsolete shade-dialog strings.
 - Aeon Lab: centered the logo on the About page.
-- Included the latest QPR2 st-hal build fix tracked by the Synkaeon source manifest.
+- Included the latest QPR2 st-hal build fix.
+
+Build:
+==============================
+- Updated Motorola Edge 40 (lyriq) Official build.
+- Build date: January 1, 2027.
+- Build type: user.
+- Build fingerprint: motorola/lyriq_g/lyriq:15/V1TLS35.73-60-3-18/c7a538-06a2b:user/release-keys.
 
 Recovery images:
 ==============================
-- boot.img: https://downloads.sourceforge.net/project/synkaeon-lyriq/boot.img
-- vendor_boot.img: https://downloads.sourceforge.net/project/synkaeon-lyriq/vendor_boot.img
-- dtbo.img: https://downloads.sourceforge.net/project/synkaeon-lyriq/dtbo.img
+- boot.img: https://downloads.sourceforge.net/project/synkaeon-lyriq/Update/boot.img
+- vendor_boot.img: https://downloads.sourceforge.net/project/synkaeon-lyriq/Update/vendor_boot.img
+- dtbo.img: https://downloads.sourceforge.net/project/synkaeon-lyriq/Update/dtbo.img
+- SHA256SUMS: https://downloads.sourceforge.net/project/synkaeon-lyriq/Update/SHA256SUMS
 
 Notes:
 ==============================
-- Update from an existing Synkaeon 1.0 build using the built-in Updater. Back up important data before updating.
 - Coming from another ROM: clean flash required; back up your data before formatting.
 - Google Apps are included. Do not flash a separate GApps package.
 - Report bugs with a log in https://t.me/SynkaeonChat
