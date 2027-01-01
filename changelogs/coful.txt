@@ -1,15 +1,14 @@
-Synkaeon 1.0, first official release
+Synkaeon 1.0, hotfix update
 
 Highlights:
 ==============================
-- Android 17 QPR2 (CP4A.261205.010), December 2026 security patch
-- Linux 4.19.191 custom kernel with EROFS and BakaSU
-- Moto Camera 4, Lunaris Dolby Atmos, and AppScaler included
-- Working VoLTE / IMS, Chipone fingerprint, Wi-Fi, Bluetooth, and MotoActions
-- SELinux Enforcing
+- Fixed Google Chrome losing internet connectivity / failing to spawn sandboxed processes (backported clone3, CAP_PERFMON, CAP_BPF, and CAP_CHECKPOINT_RESTORE to Linux 4.19.191 kernel)
+- Updated BakaSU kernel submodule to latest upstream (fb554f32) with Linux 4.19 and SELinux fixes
+- Updated TWRP boot.img link to build-8 (fixed /data decryption on release-keys + latest kernel)
 
 Notes:
 ==============================
+- Dirty flash / OTA update over previous Synkaeon 1.0 build is supported.
 - Coming from another ROM: back up your files, then format data.
 - Requires stock Android 12 firmware base.
 - Google Apps are included, do not flash GApps.

@@ -14,7 +14,7 @@
         "boot.img"
       ],
       "image_links": {
-        "boot.img": "https://github.com/Gamehacker271/android_device_motorola_coful-twrp/releases/download/build-6/twrp-coful-boot.img"
+        "boot.img": "https://github.com/Gamehacker271/android_device_motorola_coful-twrp/releases/download/build-8/twrp-coful-boot.img"
       },
       "extra_images": []
     }
