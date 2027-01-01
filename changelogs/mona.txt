@@ -1,23 +1,58 @@
-Synkaeon 1.0, December 29 update
+Synkaeon 1.0, January 1 update
 
 Highlights:
 ==============================
-- Synk Lab is now called Aeon Lab
-- New Android version page, turn it on in Aeon Lab > About
-- Network traffic monitor: new styles with a preview
-- Now Playing can show synced lyrics on the lock screen
-- New back gesture arrow style shortcut and island progress ring
-- Status bar: the HD calling icon is back
-- Trace is the new default boot animation
+- New app switcher: hold a back swipe to jump between your last apps,
+  turn it on in Aeon Lab > Miscellaneous
+- Pick from four switcher looks, and set the hold time and number of apps
+- Triple tap the navigation handle to open the current app in a freeform
+  window, turn it on in Aeon Lab > Status bar
+- Liquid Glass reworked: follows the light and dark theme, with clearer
+  text in the shade, dialogs and power menu
+- ColorOS style: glass tiles and notification cards that light up where you touch
+- ColorOS shade has its own switch on the Quick Settings panel style page
+- Quick Settings: side by side landscape layout for every panel style
+- Icon packs now apply to Quick Settings tiles
+- The volume slider can show in the separate Quick Settings panel
+- Back gesture arrow styles from the Theme Store now apply
+- Lock screen music player moved below the clock
+- Screenshots: delete button right after you take one
+- Lower quality screen recordings are now 720p at 30 fps, for smaller files
+- Animated Synkaeon banner on the plain Android version and About pages
+- The donors list is back on the Aeon Lab About page
 - Linux 6.6.118 kernel
 
 Fixes:
 ==============================
-- Two SystemUI crashes on the lock screen
-- Quick Settings: landscape layout, dark mode colors and leftover blur
-- Lock and unlock sounds with the swipe lock screen
-- Clock and icons readable right after unlocking to a light home screen
-- Volume panel: tap to set the level in the Plasma style
+- SystemUI crash when Now Playing shows album art
+- SystemUI crash when rotating with the Remix Quick Settings style
+- Popup notifications keep their card when blur is off
+- Notification cards stay whole while you swipe them
+- Lock screen island stays clear of the fingerprint icon
+- Always-on display text no longer sits over the fingerprint icon
+- Lock screen shortcuts and PIN screen are readable on glass
+- Brightness slider no longer jumps when the shade stops
+- Quick Settings header image shows while the shade moves, and keeps its
+  zoom and position
+- Quick Settings: clearer text, icons and slider levels on all panel styles
+- Internet panel no longer shows two loading bars
+- Notification dot in the status bar keeps the right color
+- Battery bar low level color setting works
+- Power menu opens more smoothly
+- Boot animation shows at its intended size
+- Text on the starting screen after boot is readable in the light theme
+- Navigation button previews in Settings follow the theme
+- Settings search hides tap and lift gestures the phone does not support
+- The Updater loads changelogs again
+- Theme Store shows downloaded styles without a connection
+- Android System Intelligence no longer crashes in the background
+- VoLTE carrier setting for Walmart Mexico is now included
+
+Device changes:
+==============================
+- Bluetooth headphones should no longer disconnect shortly after you pause
+- Battery service no longer fills the system log with errors
+- Chop-chop flashlight gesture only turns on the proximity sensor when needed
 
 Notes:
 ==============================
@@ -30,4 +65,4 @@ Notes:
 
 Mirrors:
 ==============================
-- PixelDrain: https://pixeldrain.com/u/aNVNKgiZ
+- PixelDrain: https://pixeldrain.com/u/79Wv24a1
