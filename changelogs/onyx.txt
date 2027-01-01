@@ -1,12 +1,7 @@
-Synkaeon 1.0, first official release
+Synkaeon 1.0 | December 31, 2026
 
-Highlights:
+Device changes:
 ==============================
-- Initial official release for POCO F7 (onyx).
-- Based on Android 17 QPR2.
-- Initial installation and boot tested.
-
-Notes:
-==============================
-- Coming from another ROM: back up your files, then format data.
-- Report bugs with a log in https://t.me/SynkaeonChat
+- Improved touch report rate handling.
+- Improved Brazilian Portuguese localization in Leica Camera.
+- Updated installation images.

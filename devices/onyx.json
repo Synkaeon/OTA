@@ -19,12 +19,12 @@
       ],
       "extra_images": [],
       "image_links": {
-        "boot.img": "https://pixeldrain.com/api/file/TdabSaBN?download",
-        "dtbo.img": "https://pixeldrain.com/api/file/h2foTgKf?download",
-        "vbmeta.img": "https://pixeldrain.com/api/file/jwy6dw98?download",
-        "init_boot.img": "https://pixeldrain.com/api/file/ogguU3Sm?download",
-        "recovery.img": "https://pixeldrain.com/api/file/wfEfijir?download",
-        "vendor_boot.img": "https://pixeldrain.com/api/file/43G9npCr?download"
+        "boot.img": "https://pixeldrain.com/api/file/72SyJAsu?download",
+        "dtbo.img": "https://pixeldrain.com/api/file/QebYpskF?download",
+        "vbmeta.img": "https://pixeldrain.com/api/file/EvUBBqso?download",
+        "init_boot.img": "https://pixeldrain.com/api/file/LBA7VQ8j?download",
+        "recovery.img": "https://pixeldrain.com/api/file/dP167dWc?download",
+        "vendor_boot.img": "https://pixeldrain.com/api/file/PBM1Dpjb?download"
       }
     }
   ]
