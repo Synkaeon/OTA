@@ -1,17 +1,29 @@
-Synkaeon 1.0, 30th December 2026 Update
+Synkaeon 1.0, 1st January 2027 Update
 
 Highlights:
 ==============================
 - Android 17 QPR2, based on LineageOS
 - Aeon Lab in Settings for all customization
 - New Synkaeon look, logo and boot animation
-- Bubble notifications: open apps in a bubble from their notification
 - Linux 6.12.97 kernel with BakaSU, SUSFS and a whole host of features
 
-Changelog: 
+Changelog (01/01/2027):
+==============================
+- Added delete button back to screenshot preview
+- Added customizable charging limiter
+- Allow replacing launcher recents provider
+- Allow backup and restore of Aeon Lab settings
+- Fixed quick shot in Leica Camera
+- Fixed lower quality screen recording
+
+Changelog (30/12/2026): 
 ==============================
 - Move to Leica Camera and Editor 
-- Fixed Edge lighting
+- Fixed Edge lighting and plasma volume
+
+Changelog (29/12/2026):
+==============================
+- Initial Release
 
 Notes:
 ==============================
