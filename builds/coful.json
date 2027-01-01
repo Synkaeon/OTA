@@ -1,0 +1,14 @@
+{
+  "response": [
+    {
+      "filename": "Synkaeon-17.0-20270101-coful-1.0-Official.zip",
+      "download": "https://downloads.sourceforge.net/project/gamehac-ra-builds/COFUL/Synkaeon/A17/GAPPS/Synkaeon-17.0-20270101-coful-1.0-Official.zip",
+      "timestamp": 1798775159,
+      "md5": "e7a5e0e7d2da1c77eed3a3e67955e68c",
+      "sha256": "b8daf4566e26cc84f4c3d8a135a86560f70e86e965bb68aa66f32edbd7ff58cf",
+      "size": 2369829056,
+      "version": "1.0",
+      "buildtype": "user"
+    }
+  ]
+}

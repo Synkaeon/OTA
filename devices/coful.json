@@ -1,0 +1,22 @@
+{
+  "response": [
+    {
+      "maintainer": "Gamehac_RA",
+      "currently_maintained": true,
+      "oem": "Motorola",
+      "device": "Moto G31",
+      "forum": "",
+      "chat": "https://t.me/MotoG31Community",
+      "firmware": "",
+      "paypal": "https://paypal.me/gamehacra",
+      "github": "Gamehacker271",
+      "initial_installation_images": [
+        "boot.img"
+      ],
+      "image_links": {
+        "boot.img": "https://github.com/Gamehacker271/android_device_motorola_coful-twrp/releases/download/build-6/twrp-coful-boot.img"
+      },
+      "extra_images": []
+    }
+  ]
+}
