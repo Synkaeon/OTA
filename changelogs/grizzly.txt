@@ -1,0 +1,23 @@
+Synkaeon 1.0, first official release
+
+Highlights:
+==============================
+- Android 17 QPR2, based on LineageOS, with the December 2026 security patch
+- Aeon Lab in Settings for all customization
+- New Synkaeon look, logo and boot animation
+- Update notifications show the changelog
+- See what's new in your build from the Updater
+- Bubble notifications: open apps in a bubble from their notification
+- Linux 6.18.70 GrapheneOS kernel
+
+Pixel 11 Pro:
+==============================
+- Extreme Charging: pauses background tasks to charge faster, needs a USB-PD PPS charger
+- Touch works in recovery
+
+Notes:
+==============================
+- Coming from another ROM: back up your files, then format data.
+- Includes Google firmware (CP4A.261205.008.B2).
+- Google Apps are included, do not flash GApps.
+- Report bugs with a log in https://t.me/SynkaeonChat
