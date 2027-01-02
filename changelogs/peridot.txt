@@ -1,26 +1,37 @@
-Synkaeon 1.0, first official release
+Synkaeon 1.0, January 2 update
 
 Highlights:
 ==============================
-- Android 17 QPR2, based on LineageOS, with the December 2026 security patch
-- Aeon Lab in Settings for all customization
-- New Synkaeon look, logo and boot animation
-- Back gesture can open recent apps
-- Linux 6.12.123 kernel, moved up from 6.1, built with Clang r639965
-- KernelSU Next 3.4.2, BORE scheduler and SSG I/O scheduler built in
+- Linux 6.18.70 kernel, moved up from 6.12
+- Back up and restore your Aeon Lab settings
+- Choose another default launcher and recents app without root, in Aeon Lab
+- Back gesture app switcher: set the hold time and the number of apps
+- Liquid Glass reworked: follows the light and dark theme, with clearer
+  text in the shade, dialogs and power menu
+- ColorOS style: glass tiles and notification cards, with the sizes and
+  colors of ColorOS 17
+- Quick Settings: better landscape layout, and a switch to swap the sides
+  of the separate panels
+- Change the call volume from Quick Settings during a call
+- HyperOS rings charging animation
+- Lock screen music player moved below the clock
+
+Fixes:
+==============================
+- Lock screen clocks no longer fall back to the default one
+- Folders no longer jump to the top while opening
+- Edit on a screenshot opens the right app
+- A-GPS switch shows its real state
+- One UI Sans shows semi-bold and extra bold text correctly
 
 POCO F6 and REDMI Turbo 3:
 ==============================
-- Blobs and firmware from HyperOS 4 (OS4.0.1.0.XNPEUXM)
-- Adreno 0800.77 GPU driver
-- Display, audio, video, Bluetooth and mobile data parts from SM8850
-- Dolby 3.14 that runs on the audio chip instead of the CPU
-- MIUI Camera 6.7
-- Rounded corners drawn by the display hardware, better HDR and Vulkan composition
-- Reworked light sensor for correct auto brightness
-- Own thermal engine and the Agmad Peridot app: thermal profiles, game mode, sound and high brightness
-- 480 Hz touch polling
-- Fixed weak vibration clicks and the IR blaster
+- Fixed Dolby having no effect
+- Fixed the speakers on phones with FourSemi amplifiers
+- Fixed silent USB-C headphones, added support for analog adapters
+- Fixes for camera, mobile data and Wi-Fi
+- KernelSU Next 3.5.0 built in: update its app to 3.5.0 too
+- BORE 7.0.6 and CASS schedulers, schedutil in place of WALT
 
 Full list of changes: https://github.com/ahmedtohamy1/changelog
 
