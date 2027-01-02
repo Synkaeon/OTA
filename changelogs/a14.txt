@@ -1,0 +1,17 @@
+Synkaeon 1.0, first official release
+
+Highlights:
+==============================
+- Android 17 QPR2 with the December 2026 security patch
+- Smoother Quick Settings and notification panels
+- Static shade background, turn it off in the blur settings
+- Linux 5.10.276 kernel
+
+Notes:
+==============================
+- Only for SM-A145F and SM-A145M.
+- Coming from another ROM: back up your files, then format data.
+- Installation with TWRP:
+  https://xdaforums.com/t/4815665/
+- Google Apps are included, do not flash GApps.
+- Report bugs with a log in https://t.me/SynkaeonChat
