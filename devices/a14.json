@@ -1,0 +1,22 @@
+{
+  "response": [
+    {
+      "maintainer": "cLangsdorff",
+      "currently_maintained": true,
+      "oem": "Samsung",
+      "device": "Galaxy A14 4G",
+      "forum": "https://xdaforums.com/t/guide-a145f-m-a135f-m-how-to-flash-zip-custom-roms-aosp-one-ui-twrp-patched-vbmeta.4815665/",
+      "chat": "https://t.me/a14stuffschat",
+      "firmware": "",
+      "paypal": "https://github.com/clangsdorff/cLangsdorff#donate",
+      "github": "clangsdorff",
+      "initial_installation_images": [
+        "recovery.img"
+      ],
+      "image_links": {
+        "recovery.img": "https://github.com/s5e3830-dev/twrp_device_samsung_a14/releases/download/3.7.1_12-6/twrp-3.7.1_12-a14-langsdorff4.1p-20261221.tar.md5"
+      },
+      "extra_images": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "response": [
+    {
+      "filename": "Synkaeon-17.0-20270102-a14-1.0-Official.zip",
+      "download": "https://downloads.sourceforge.net/project/synkaeon-a14/1.0/Synkaeon-17.0-20270102-a14-1.0-Official.zip",
+      "timestamp": 1798863492,
+      "md5": "fbbe58bdf3e37111b6f57decdf364813",
+      "sha256": "c30bd833800216dbe49bf3e1671da4a469fafe6e8f02840fbb8a774e0d1efe87",
+      "size": 3543850961,
+      "version": "1.0",
+      "buildtype": "user"
+    }
+  ]
+}
