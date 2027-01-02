@@ -1,0 +1,14 @@
+{
+  "response": [
+    {
+      "filename": "Synkaeon-17.0-20270101-kodiak-1.0-Official.zip",
+      "download": "https://rom.luuxis.fr/synkaeon/download/kodiak/Synkaeon-17.0-20270101-kodiak-1.0-Official.zip",
+      "timestamp": 1798824717,
+      "md5": "35a38265c732852b6611edb9344fbdb1",
+      "sha256": "4109ca6a24ee8caa9c8271ff5897b8180b711dfe2331910f22f9480fd94ec96a",
+      "size": 3229837046,
+      "version": "1.0",
+      "buildtype": "user"
+    }
+  ]
+}
