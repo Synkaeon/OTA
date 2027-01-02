@@ -1,0 +1,14 @@
+{
+  "response": [
+    {
+      "filename": "Synkaeon-17.0-20270101-cubs-1.0-Official.zip",
+      "download": "https://rom.luuxis.fr/synkaeon/download/cubs/Synkaeon-17.0-20270101-cubs-1.0-Official.zip",
+      "timestamp": 1798802212,
+      "md5": "7970ef27be6233e2f172d7fd1861f434",
+      "sha256": "66ce75615aa48848214e57ea8c86618b9792ac53278e079527f347239c66352e",
+      "size": 3235192275,
+      "version": "1.0",
+      "buildtype": "user"
+    }
+  ]
+}
