@@ -3,16 +3,14 @@
     {
       "maintainer": "KonekoDev",
       "currently_maintained": true,
-      "oem": "REDMI",
-      "device": "15",
+      "oem": "Xiaomi",
+      "device": "POCO M7 4G / REDMI 15 4G",
       "forum": "",
       "chat": "https://t.me/SynkaeonChat",
       "firmware": "",
       "paypal": "",
       "github": "kusonekoworld-max",
-      "initial_installation_images": [
-        "recovery.img"
-      ],
+      "initial_installation_images": ["recovery.img", "boot.img"],
       "image_links": {
         "recovery.img": "https://pixeldrain.com/api/file/2oHWPYJP?download",
         "boot.img": "https://pixeldrain.com/api/file/6udprqTs?download"
