@@ -1,0 +1,14 @@
+{
+  "response": [
+    {
+      "filename": "Synkaeon-17.0-20270101-grizzly-1.0-Official.zip",
+      "download": "https://rom.luuxis.fr/synkaeon/download/grizzly/Synkaeon-17.0-20270101-grizzly-1.0-Official.zip",
+      "timestamp": 1798822039,
+      "md5": "a6b8965e5e30f2f76e3a27c7f1408ca4",
+      "sha256": "91d3e25126359f289d06ed91582ba4acfcf54e42ddf398cc798170939af29d76",
+      "size": 3225639364,
+      "version": "1.0",
+      "buildtype": "user"
+    }
+  ]
+}

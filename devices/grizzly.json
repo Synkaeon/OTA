@@ -1,0 +1,16 @@
+{
+  "response": [
+    {
+      "maintainer": "Luuxis",
+      "currently_maintained": true,
+      "oem": "Google",
+      "device": "Pixel 11 Pro",
+      "forum": "",
+      "firmware": "https://dl.google.com/dl/android/aosp/grizzly-cp4a.261205.008.b2-factory-9702efe9.zip",
+      "paypal": "https://paypal.me/Luuxis82",
+      "github": "Luuxis",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}
